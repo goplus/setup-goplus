@@ -112,7 +112,7 @@ function checkVersion(versionSpec: string): string {
 }
 
 function gopVersion(): string {
-  const out = execSync('gop env GOPVERSION', { env: process.env })
+  const out = execSync('xgo env XGOVERSION', { env: process.env })
   return out.toString().trim().replace(/^v/, '')
 }
 
